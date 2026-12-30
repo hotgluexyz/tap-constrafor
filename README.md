@@ -30,6 +30,12 @@ tap-constrafor --help
 tap-constrafor --config CONFIG --discover > ./catalog.json
 ```
 
+Both `insurance_policy` and `insurance_policy_detail` expose the policy-level
+`effective_date` as a nullable date (`YYYY-MM-DD`). It is read-only in Constrafor
+and is separate from the insurance request's `start_date` and the policy's
+`created_at` timestamp. Refresh discovery and select the field for existing
+integrations to include it in sync output.
+
 ## Development
 
 ```bash
